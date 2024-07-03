@@ -6,14 +6,16 @@ from ecdsa import ellipticcurve, curves
 # Used for hash to integer conversion
 import binascii as Binary
 
+import universalVars as uv
+
 
 # Full disclosure, this function is from Chat-GPT
 # I understand it as far as code goes, but
 # elliptic curves are beyond my understanding
 # All comments are my own
-def double_and_add(scalar, point):
+def double_and_add(scalar):
     result = ellipticcurve.INFINITY
-    addend = point
+    addend = uv.G
 
     while scalar:
         if scalar & 1:
@@ -23,7 +25,10 @@ def double_and_add(scalar, point):
 
     return result
 
-
+def giveG():
+    curve = Curve
+    uv.G = curve.generator
+    order = uv.G.order()
 
 # Generates a hash and returns it as an integer
 def hashAndInt(rx, tx, px, m):
@@ -41,3 +46,11 @@ def hashAndInt(rx, tx, px, m):
 
     # Returns integer value of hash
     return hashInt
+
+
+def writeTo(fileName, entries):
+    writeFile = open(fileName, "w")
+    for item in entries:
+        writeFile.write(item + "\n")
+    writeFile.close()
+    print("\nFile Written @ " + fileName)

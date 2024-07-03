@@ -1,13 +1,5 @@
 import adaptSigFunctions as asFunc
-from ecdsa import NIST256p as Curve
-from ecdsa import ellipticcurve, curves
-
-
-# Initializes curve vars for calculations
-
-curve = Curve
-G = curve.generator
-order = G.order()
+import universalVars as uv
 
 # Obtains commitment from user 'A'
 key = int(input("Enter a Private Key: "))
@@ -21,21 +13,36 @@ p = key
 r = nonce
 t = hiddenValue
 m = payload
-
-R = asFunc.double_and_add(r, G)
-P = asFunc.double_and_add(p, G)
-T = asFunc.double_and_add(t, G)
+# Calculates elliptic curve points
+R = asFunc.double_and_add(r).x()
+uv.P = asFunc.double_and_add(p).x()
+T = asFunc.double_and_add(t).x()
 
 # Calculates commit
-hashInt = asFunc.hashAndInt(R.x(), T.x(), P.x(), m)
-commit = r + t + hashInt * p
-
-s = commit
-
+hashInt = asFunc.hashAndInt(R, T, uv.P, m)
+s = r + t + hashInt * p
 sB = s - t
 
-outputFile = open("userAtoB.txt", "w")
-outputFile.write(str(sB))
-outputFile.write("\n" + str(R.x()))
-outputFile.write("\n" + str(T.x()))
-outputFile.close()
+
+asFunc.writeTo("AdaptSig/userAtoB.txt", ["s': " + str(sB), 
+                                         "R: " + str(R),
+                                         "T: " + str(T)])
+
+
+asFunc.writeTo("AdaptSig/userA.txt", ["p: " + str(p), 
+                                      "r: " + str(r),
+                                      "t: " + str(t), 
+                                      "m: " + str(m),
+                                      "R: " + str(R),
+                                      "T: " + str(T), 
+                                      "s: " + str(s),
+                                      "s': " + str(sB)])
+
+uv.mA = m
+
+# Buffer inbetween user A and user B's parts
+print("\n\nOnly proceed once recipent has confirmed")
+print("that their end of the transaction has been")
+print("completed")
+input("Press ENTER to proceed")
+
