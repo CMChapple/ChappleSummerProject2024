@@ -6,8 +6,11 @@ from ecdsa import ellipticcurve, curves
 # Used for hash to integer conversion
 import binascii as Binary
 
-import universalVars as uv
 
+
+curve = Curve
+G = curve.generator
+order = G.order()
 
 # Full disclosure, this function is from Chat-GPT
 # I understand it as far as code goes, but
@@ -15,7 +18,7 @@ import universalVars as uv
 # All comments are my own
 def double_and_add(scalar):
     result = ellipticcurve.INFINITY
-    addend = uv.G
+    addend = G
 
     while scalar:
         if scalar & 1:
@@ -25,16 +28,11 @@ def double_and_add(scalar):
 
     return result
 
-def giveG():
-    curve = Curve
-    uv.G = curve.generator
-    order = uv.G.order()
-
 # Generates a hash and returns it as an integer
-def hashAndInt(rx, tx, px, m):
+def hashAndInt(R, T, P, m):
     # Calculates values inputed into the hash
-    preHash = rx + tx
-    preHash = str(preHash) + str(px) + m
+    preHash = R + T
+    preHash = str(preHash) + str(P) + str(m)
     # Generates hash as sha256
     preHash = bytes(preHash, 'utf-8')
     hashValue = Hash.new('sha256')
@@ -53,4 +51,8 @@ def writeTo(fileName, entries):
     for item in entries:
         writeFile.write(item + "\n")
     writeFile.close()
-    print("\nFile Written @ " + fileName)
+    #print("\nFile Written @ " + fileName)
+
+def calcS(R,T,P,m,r,t,p):
+    hashInt = hashAndInt(R, T, P, m)
+    return r + t + (hashInt * p)
