@@ -12,6 +12,8 @@ curve = Curve
 G = curve.generator
 order = G.order()
 
+marginOfError = 0.0000001
+
 # Full disclosure, this function is from Chat-GPT
 # I understand it as far as code goes, but
 # elliptic curves are beyond my understanding
@@ -26,7 +28,7 @@ def double_and_add(scalar):
         addend = addend + addend
         scalar >>= 1
 
-    return result
+    return result.x()
 
 # Generates a hash and returns it as an integer
 def hashAndInt(R, T, P, m):
@@ -46,12 +48,12 @@ def hashAndInt(R, T, P, m):
     return hashInt
 
 
-def writeTo(fileName, entries):
-    writeFile = open(fileName, "w")
+def writeTo(entries, turnID):
+    writeFile = open("dataTransfer.txt", "w")
     for item in entries:
         writeFile.write(item + "\n")
     writeFile.close()
-    #print("\nFile Written @ " + fileName)
+    print("\nFile Written @ dataTransfer.txt")
 
 def calcS(R,T,P,m,r,t,p):
     hashInt = hashAndInt(R, T, P, m)

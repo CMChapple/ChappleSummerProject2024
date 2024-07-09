@@ -2,7 +2,7 @@
 import adaptSigFunctions as asFunc
 
 # Imports neccesary vars from User A's text document
-inputFile = open("AdaptSig/userAtoB.txt", "r")
+inputFile = open("r")
 
 # User A's public signature
 sB = int(inputFile.readline()[4:-1])
@@ -40,7 +40,8 @@ if abs(value1/value2) > 0.99999999 or abs(value1/value2) < 1.0000001:
     p = key
     r = nonce
     m = payload
-    R = asFunc.double_and_add(r).x()    
+    R = asFunc.double_and_add(r)
+    P = asFunc.double_and_add(p)    
     # Calculates public signature
     hashInt = asFunc.hashAndInt(R, int(T), P, m)
     s = r + hashInt * p
@@ -62,7 +63,7 @@ else:
 input("\n\nUserB pt1 finished\nPress ENTER once user A has confirmed")
 
 # Gets signature from user A
-inputFile = open("AdaptSig/userAtoB.txt", "r")
+inputFile = open("r")
 sC = int(inputFile.readline()[0:-1])
 inputFile.close()
 
