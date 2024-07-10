@@ -1,30 +1,26 @@
-import adaptSigFunctions as asFunc
+#Python 3.12.3
+
+import functions as asFunc
 
 # Variables, deffinitions, and permissions
-# p - private key - used to encrypt the data. User B should not know this value
-# r - nonce - Number-Used-Once - Any value that can not be repeated in the transaction. User B should not know this value
-# t - hidden value - Value used to obscure signature. User B should be able to deduce this value, only after user A completes the transaction
-# m - payload - contains the data that will be transfered to user B. User B should have prior knowledge in order to verify the public signature
-# G - elliptic curve point - A very large prime number used to make variables public
-# P - public key - (pG) - A shared key used to verify the validity of a signature. User B should have prior knowledge of this
-# R - public nonce - (rG) - A shared nonce value. User B should be given this in the adaptor signature
-# T - public value - (tG) - A value used by both users. User B should be given this in the adaptor signature
-# s - signature - The value needed to complete the blockchain transaction. User B should deduce this value after User A finishes the transaction
-# S - adapted signature - The distorted signature that can be shared. User B should be given this in the adaptor signature
+    # p - private key - used to encrypt the data. User B should not know this value
+    # r - nonce - Number-Used-Once - Any value that can not be repeated in the transaction. User B should not know this value
+    # t - hidden value - Value used to obscure signature. User B should be able to deduce this value, only after user A completes the transaction
+    # m - payload - contains the data that will be transfered to user B. User B should have prior knowledge in order to verify the public signature
+    # G - elliptic curve point - A very large prime number used to make variables public
+    # P - public key - (pG) - A shared key used to verify the validity of a signature. User B should have prior knowledge of this
+    # R - public nonce - (rG) - A shared nonce value. User B should be given this in the adaptor signature
+    # T - public value - (tG) - A value used by both users. User B should be given this in the adaptor signature
+    # s - signature - The value needed to complete the blockchain transaction. User B should deduce this value after User A finishes the transaction
+    # S - adapted signature - The distorted signature that can be shared. User B should be given this in the adaptor signature
 
-# Obtains commitment from user 'A'
+# Gets variables from user A
 sessID = str(input("Enter a session ID: "))
-key = int(input("Enter a Private Key: "))
-nonce = int(input("Enter a Nonce Value: "))
-hiddenValue = int(input("Enter a Hidden Value: "))
-payload = str(input("Enter a Payload: "))
+p = int(input("Enter a Private Key: "))
+r = int(input("Enter a Nonce Value: "))
+t = int(input("Enter a Hidden Value: "))
+m = str(input("Enter a Payload: "))
 
-
-# Converts aliases into formula terms
-p = key
-r = nonce
-t = hiddenValue
-m = payload
 
 # Calculates elliptic curve points
 R = int (asFunc.double_and_add(r))
@@ -48,22 +44,20 @@ asFunc.writeTo( [sessID + '1',
 
 
 # Buffer in between user B and user A pt 2
-inputFile = open("dataTransfer.txt", "r")
-while(inputFile.readline() != sessID + '2'):
-    input("\n\nPress ENTER once user B has confirmed")
+lines = asFunc.gate(sessID, '2')
 
 # Inputs variables from UserB's public file
-bS = float(inputFile.readline()[3:-1])
-bR = float(inputFile.readline()[3:-1])
-inputFile.readline()
-mB = inputFile.readline()[3:-1]
-inputFile.close()
+bS = float(lines[1][3:-1])
+bR = float(lines[2][3:-1])
+mB = lines[4][3:-1]
+
 
 value1 = float(s+t * asFunc.G)
 value2 = float(bR) + float(T) + asFunc.hashAndInt(bR,T,P,mB) * P
 
-if abs(value1/value2) > 1 - asFunc.marginOfError or abs(value1/value2) < 1 + asFunc.marginOfError:
+if abs(value1-value2) > asFunc.marginOfError:
     print("Verification Succeeded\nTransaction Complete")
     sC = bS + t
 
-    asFunc.writeTo([str(sC)], 3)
+    asFunc.writeTo(sessID + '3',
+                   [str(sC)], )

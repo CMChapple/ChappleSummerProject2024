@@ -2,25 +2,25 @@
 =========================================================================================================================================================
 	                                                                    This Project
 =========================================================================================================================================================
-
-  Hello, as the name implies this project was written by me, Chris Chapple, during my 2024 summer internship at The University of Notre Dame's 
-  Center for Research Computing's Blockchain Lab. This project replicates the adaptor signature process which is used to allow trustless blockchain 
-  transactions. The equations are not my own, and this project is meant as an artifact to prove my knowledge of programming, as well as cybersecurity 
-  and blockchain interoperability.
-
+|                                                                                                                                                       |
+|  Hello, as the name implies this project was written by me, Chris Chapple, during my 2024 summer internship at The University of Notre Dame's         |
+|  Center for Research Computing's Blockchain Lab. This project replicates the adaptor signature process which is used to allow trustless blockchain    |
+|  transactions. The equations are not my own, and this project is meant as an artifact to prove my knowledge of programming, as well as cybersecurity  |
+|  and blockchain interoperability.                                                                                                                     |
+|                                                                                                                                                       |
 =========================================================================================================================================================
                                                                     Adaptor Signatures
 	                                                                        Theory
 =========================================================================================================================================================
-
-  Adaptor signatures are a type of atomic swap, which means that one part of a transaction cannot occur without triggering the second half. 
-  This ensures nonrepudiation in the transaction. Once user A claims their currency, they can not stop user B from accepting payment.
-  Blockchain transactions, like most transactions, require signatures to validate. The signature adaptor works by allowing user A to distort 
-  their signature and then allow user B to confirm that the signature is valid, using a zero knowledge proof, and to create their own distorted 
-  signature using the same equation all without knowing the actual equation. Since user A knows the equation, they can decrypt user B's signature, 
-  but as the transaction is on the blockchain, they must do so publicly. User B can see the public broadcast, and now knows their own encrypted and 
-  decrypted signature, and can use the difference to decrypt user A's signature and complete their half of the transaction.
-
+|                                                                                                                                                       |
+|  Adaptor signatures are a type of atomic swap, which means that one part of a transaction cannot occur without triggering the second half.            |
+|  This ensures nonrepudiation in the transaction. Once user A claims their currency, they can not stop user B from accepting payment.                  |
+|  Blockchain transactions, like most transactions, require signatures to validate. The signature adaptor works by allowing user A to distort           |
+|  their signature and then allow user B to confirm that the signature is valid, using a zero knowledge proof, and to create their own distorted        |
+|  signature using the same equation all without knowing the actual equation. Since user A knows the equation, they can decrypt user B's signature,     |
+|  but as the transaction is on the blockchain, they must do so publicly. User B can see the public broadcast, and now knows their own encrypted and    |
+|  decrypted signature, and can use the difference to decrypt user A's signature and complete their half of the transaction.                            |
+|                                                                                                                                                       |
 =========================================================================================================================================================
                                                                     Adaptor Signatures
 	                                                                        Math

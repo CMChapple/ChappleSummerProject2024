@@ -1,3 +1,5 @@
+#Python 3.12.3
+
 # Used for hashes
 import hashlib as Hash
 # Used for elliptic curves
@@ -6,13 +8,13 @@ from ecdsa import ellipticcurve, curves
 # Used for hash to integer conversion
 import binascii as Binary
 
-
+fileName = "Theory/dataTransfer.txt"
 
 curve = Curve
 G = curve.generator
 order = G.order()
 
-marginOfError = 0.0000001
+marginOfError = 0.0001
 
 # Full disclosure, this function is from Chat-GPT
 # I understand it as far as code goes, but
@@ -48,8 +50,8 @@ def hashAndInt(R, T, P, m):
     return hashInt
 
 
-def writeTo(entries, turnID):
-    writeFile = open("dataTransfer.txt", "w")
+def writeTo(entries):
+    writeFile = open("Theory/dataTransfer.txt", "w")
     for item in entries:
         writeFile.write(item + "\n")
     writeFile.close()
@@ -58,3 +60,16 @@ def writeTo(entries, turnID):
 def calcS(R,T,P,m,r,t,p):
     hashInt = hashAndInt(R, T, P, m)
     return r + t + (hashInt * p)
+
+def gate(index, turn):
+    file = open(fileName, "r")
+    fileLines = file.readlines()
+    file.close()
+    print(fileLines)
+    while fileLines[0] != index + turn:
+        input("\nPress ENTER once the other party confirms")
+        file = open(fileName, "r")
+        fileLines = file.readlines()
+        file.close()
+    file.close()
+    return fileLines
