@@ -28,7 +28,33 @@
 |       session IDs match, the program will run a verification check to ensure that the signature given by User  |
 |       A is correct. If the check fails, debug information will be given, the mathmatical equations are on the  |
 |       main README                                                                                              |
+|   4. User A                                                                                                    |
+|       User A hits enter once User B is finished. The program will use user B's variables to once again verify  |
+|       the signature. Once the signature has passed, program A will print user B's signature and update the     |
+|       dataTransfer.txt file                                                                                    |
+|   5. User B                                                                                                    |
+|       User B hits enter once User A is finished. The program runs one last check to verify that the data is    |
+|       correct. Once this is complete, program B will print user A's signature                                  |
 |                                                                                                                |
-|       ...                                                                                                      |
+==================================================================================================================
+                                          Variables and Permissions
+==================================================================================================================
+|                                                                                                                |
+|   p - private key - used to encrypt the data. User B should not know this value                                |
+|   r - nonce - Number-Used-Once - Any value that can not be repeated in the transaction. User B should not      |
+|   know this value                                                                                              |
+|   t - hidden value - Value used to obscure signature. User B should be able to deduce this value, only after   |
+|   user A completes the transaction                                                                             |
+|   m - payload - contains the data that will be transfered to user B. User B should have prior knowledge in     |
+|   order to verify the public signature                                                                         |
+|   G - elliptic curve point - A very large prime number used to make variables public                           |
+|   P - public key - (pG) - A shared key used to verify the validity of a signature. User B should have prior    |
+|   knowledge of this                                                                                            |
+|   R - public nonce - (rG) - A shared nonce value. User B should be given this in the adaptor signature         |
+|   T - public value - (tG) - A value used by both users. User B should be given this in the adaptor signature   |
+|   s - signature - The value needed to complete the blockchain transaction. User B should deduce this value     |
+|   after User A finishes the transaction                                                                        |
+|   S - adapted signature - The distorted signature that can be shared. User B should be given this in the       |
+|   adaptor signature                                                                                            |
 |                                                                                                                |
 ==================================================================================================================

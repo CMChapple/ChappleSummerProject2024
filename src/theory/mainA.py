@@ -2,6 +2,7 @@
 
 import functions as asFunc
 
+
 # Variables, deffinitions, and permissions
     # p - private key - used to encrypt the data. User B should not know this value
     # r - nonce - Number-Used-Once - Any value that can not be repeated in the transaction. User B should not know this value
@@ -23,9 +24,9 @@ m = str(input("Enter a Payload: "))
 
 
 # Calculates elliptic curve points
-R = int (asFunc.double_and_add(r))
-P = int (asFunc.double_and_add(p))
-T = int (asFunc.double_and_add(t))
+R = r * asFunc.G
+P = p * asFunc.G
+T = t * asFunc.G
 
 # Calculates signature and public signature
 hashInt = asFunc.hashAndInt(R, T, P, m)
@@ -47,17 +48,13 @@ asFunc.writeTo( [sessID + '1',
 lines = asFunc.gate(sessID, '2')
 
 # Inputs variables from UserB's public file
-bS = float(lines[1][3:-1])
-bR = float(lines[2][3:-1])
-mB = lines[4][3:-1]
+bS = lines[1][3:-1]
+bR = lines[2][3:-1]
+bP = lines[4][3:-1]
+mB = lines[5][3:-1]
 
+bs = bS + t
 
-value1 = float(s+t * asFunc.G)
-value2 = float(bR) + float(T) + asFunc.hashAndInt(bR,T,P,mB) * P
-
-if abs(value1-value2) > asFunc.marginOfError:
-    print("Verification Succeeded\nTransaction Complete")
-    sC = bS + t
-
-    asFunc.writeTo(sessID + '3',
-                   [str(sC)], )
+if asFunc.confirm(bs, (bR + T), [bR, T, bP, mB], bP):
+    print("Verification Succeeded\nUser B's Signature is", bs)
+    asFunc.writeTo([sessID + '3', str(bs)])
