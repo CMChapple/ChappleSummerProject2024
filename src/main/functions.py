@@ -10,7 +10,9 @@ G = (NIST256p.generator).x()
 def hashAndInt(R, T, P, m):
     # Calculates values inputed into the hash
     preHash = R + T
+    #print("ph1:", preHash)
     preHash = str(preHash) + str(P) + str(m)
+    #print("ph2:", preHash)
     # Stores content as bytes as preq for hashing
     preHash = bytes(preHash, 'utf-8')
     # Creates hash object
@@ -22,6 +24,7 @@ def hashAndInt(R, T, P, m):
     hashBin = hashValue.digest()
     hashInt = int.from_bytes(hashBin, byteorder='big')
 
+    #print(hashInt)
     # Returns integer value of hash
     return hashInt
 
@@ -35,16 +38,34 @@ def writeTo(fileName, entries):
     # Confirms success and destination address
     print("\nFile Written @", fileName)
 
+def appendTo(linesSkipped, fileName, entries):
+    readFile = open(fileName, "r")
+    y = readFile.readlines()
+    writeFile = open(fileName, "w")
+    
+    
+    for i in range (0,linesSkipped):
+        writeFile.write(y[i])
+    for item in entries:
+        writeFile.write(item + "\n")
+    writeFile.close()
+    readFile.close()
+
+def calcS(add,hash,mult):
+    hash = Decimal(hashAndInt(hash[0], hash[1], hash[2], hash[3]))
+    s = Decimal(add) + Decimal(hash) * Decimal(mult)
+    return s
+
 # Completes calculations for varifications
 # Takes the following: int, int, [int,int,int,str], int
 # Formula: sig * G ?= add + H(hash[0] + hash[1] || hash [3] || hash[4]) * mult
 # Where (?=) = If equals ; (H()) = Hash of, as an int ; (||) = Concatinate
 def confirm(sig, add, hash, mult):
     sig = Decimal(sig) * Decimal(G)
-    hash = Decimal(hashAndInt(hash[0], hash[1], hash[2], hash[3]))
-    value = Decimal(add) + (hash * Decimal(mult))
+    value = calcS(add,hash,mult)
     if sig == value:
         return True
     else:
-        print("Verification Failed")
+        print("Verification Failed\n", sig, "\n", value, "\n", add)
         return False
+    
