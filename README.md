@@ -2,6 +2,8 @@
 
 # This Project
 
+>> Please check the TODO file [here](./TODO_Crosschain_DEX_Testing.md) for spec.
+
 Hello, as the name implies this project was written by me, Chris Chapple, during my 2024 summer internship at The University of Notre Dame's Center for Research Computing's Blockchain Lab. This project replicates the adaptor signature process which is used to allow trustless blockchain transactions. The equations are not my own, and this project is meant as an artifact to prove my knowledge of programming, as well as cybersecurity and blockchain interoperability.
 
 ## Adaptor Signatures: Theory
