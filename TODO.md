@@ -1,78 +1,66 @@
-# Todo tasks and guidance
+# TODO
 
-## Assignment Specification: Research and Performance Testing of Centralized Exchanges on Polkadot and Cosmos
+## Assignment Specification: Research and Performance Analysis of Decentralized Exchanges on Polkadot and Cosmos
 
 ### Objective
-The objective of this assignment is to research centralized exchanges (CEXs) built on top of the Polkadot and Cosmos ecosystems and to test the performance of these exchanges using their APIs. As an example, you will use THORChain's API to benchmark performance metrics.
+The goal of this assignment is to conduct a comprehensive study of decentralized exchanges (DEXs) built on the Polkadot and Cosmos ecosystems, and to perform a detailed performance analysis of THORChain's API as a representative example.
 
 ### Tasks
 
-#### Part 1: Research Centralized Exchanges on Polkadot and Cosmos
-1. **Research and Identification**:
-   - Research and identify centralized exchanges that are built on the Polkadot and Cosmos ecosystems.
-   - Document the names and brief descriptions of these exchanges.
+#### Part 1: Research on Decentralized Exchanges (40% of total grade)
 
-2. **Documentation**:
-   - For each identified exchange, provide the following information:
-     - Name of the exchange
-     - Overview of its features
-     - Supported trading pairs
-     - Any unique aspects or innovations
-   - Provide references to your sources.
+1. Identify and list at least 5 decentralized exchanges built on Polkadot and 5 built on Cosmos.
+2. For each DEX, provide the following information:
+   - Name and brief description
+   - Key features and functionalities
+   - Supported trading pairs
+   - Unique selling points or innovations
+3. Compare and contrast the DEXs on each ecosystem, highlighting similarities and differences.
+4. Analyze the cross-chain capabilities of these DEXs, focusing on how they handle interoperability.
 
-#### Part 2: Performance Testing with THORChain API
-1. **Overview of THORChain**:
-   - Provide a brief overview of THORChain, including its purpose, features, and how it facilitates cross-chain swaps.
+#### Part 2: THORChain API Performance Testing (50% of total grade)
 
-2. **API Setup**:
-   - Set up the THORChain API for testing. Include steps on how to access the API, any necessary authentication, and how to make basic API calls.
-   - Provide sample code snippets for setting up and making API calls in a programming language of your choice (e.g., Python, JavaScript).
+1. Set up the THORChain API for testing:
+   - Document the setup process
+   - Provide code snippets for API authentication and basic calls
+2. Define and implement performance metrics for testing:
+   - Latency
+   - Throughput
+   - Error rate
+   - Data consistency
+3. Design and execute a series of performance tests:
+   - Document your testing methodology
+   - Perform at least 100 API calls for each test scenario
+   - Record and analyze the results
+4. Implement error handling and analyze any errors encountered during testing
+5. Compare THORChain's performance with at least two other DEXs (if data is available)
 
-3. **Performance Metrics**:
-   - Define the performance metrics you will be testing. These may include:
-     - Latency: Time taken to receive a response from the API.
-     - Throughput: Number of transactions processed per second.
-     - Error Rate: Frequency of errors encountered during API calls.
-     - Data Consistency: Accuracy and reliability of the data returned by the API.
+#### Part 3: Report and Presentation (10% of total grade)
 
-4. **Testing and Results**:
-   - Conduct performance tests using the THORChain API. Document the methodology and tools used for testing.
-   - Record and analyze the results of your tests. Present the data in a clear and concise manner, using tables and graphs where appropriate.
-   - Discuss any observed performance bottlenecks or issues.
-
-5. **Comparison and Analysis**:
-   - Compare the performance of THORChain with other similar decentralized exchanges if data is available.
-   - Analyze how the performance of THORChain can be indicative of potential performance for centralized exchanges on Polkadot and Cosmos.
+1. Write a comprehensive report (3000-4000 words) detailing your findings from Parts 1 and 2.
+2. Prepare a 10-minute presentation summarizing your research and test results.
 
 ### Deliverables
-1. **Research Report**:
-   - A comprehensive report detailing your findings on centralized exchanges built on Polkadot and Cosmos.
-   - Include all relevant information, references, and any challenges faced during the research.
-
-2. **Performance Testing Report**:
-   - A detailed report on the performance testing of the THORChain API.
-   - Include setup instructions, methodology, results, analysis, and any recommendations for improvement.
-
-3. **Code Repository**:
-   - A repository containing all the code used for setting up and testing the THORChain API.
-   - Ensure the code is well-documented and includes instructions for replication.
-
-### Submission Guidelines
-- Submit the research report and performance testing report as PDF documents.
-- Provide a link to the code repository (e.g., GitHub) with appropriate access permissions.
-- Ensure all documents and code are well-organized and clearly labeled.
-
-### Resources
-- [THORChain Official Website](https://thorchain.org)
-- [THORSwap Official Website](https://www.thorswap.finance)
-- [Polkadot Ecosystem Overview](https://coinbureau.com/analysis/top-polkadot-projects/)
-- [Cosmos Ecosystem Overview](https://www.altcoinbuzz.io/reviews/exchanges/top-3-centralized-exchanges-in-cosmos/)
+1. Research report on DEXs (PDF format)
+2. THORChain API performance testing code (GitHub repository)
+3. Performance test results and analysis (PDF format)
+4. Final presentation slides (PDF or PowerPoint format)
 
 ### Evaluation Criteria
-- **Research Quality**: Depth and accuracy of the research on centralized exchanges.
-- **Technical Proficiency**: Ability to set up and use the THORChain API effectively.
-- **Performance Analysis**: Thoroughness and clarity in testing and analyzing performance metrics.
-- **Documentation**: Clarity, organization, and completeness of the reports and code documentation.
-- **Critical Thinking**: Ability to compare, analyze, and provide insights based on the performance data.
+- Thoroughness and accuracy of DEX research (25%)
+- Quality and depth of THORChain API performance analysis (35%)
+- Code quality and documentation (20%)
+- Clarity and organization of report and presentation (15%)
+- Critical analysis and insights (5%)
 
-Good luck, and happy researching!
+### Resources
+- Polkadot and Cosmos official documentation
+- THORChain API documentation
+- Academic papers on blockchain interoperability and DEX performance
+
+### Submission Guidelines
+- All reports should be in PDF format, using 12-point font and 1.5 line spacing
+- Code should be well-commented and follow best practices for the chosen programming language
+- Submit all deliverables through the course management system by the specified deadline
+
+This assignment will test your ability to research complex blockchain ecosystems, implement API testing, analyze performance data, and present your findings clearly and concisely. Good luck!
