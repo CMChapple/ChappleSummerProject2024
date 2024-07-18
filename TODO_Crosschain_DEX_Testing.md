@@ -5,6 +5,8 @@ Please refer to this tree for the Crosschain DEX to test:
 
 ## Assignment Specification: Research and Performance Analysis of Decentralized Exchanges on Polkadot and Cosmos
 
+Bonus: Test the API of additional 5 DEX you selected (after THORChain testing)
+
 ### Objective
 The goal of this assignment is to conduct a comprehensive study of decentralized exchanges (DEXs) built on the Polkadot and Cosmos ecosystems, and to perform a detailed performance analysis of THORChain's API as a representative example.
 
