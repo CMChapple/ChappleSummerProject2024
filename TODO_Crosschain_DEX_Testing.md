@@ -1,5 +1,8 @@
 # TODO
 
+Please refer to this tree for the Crosschain DEX to test:
+![image](img/Cross-chain_DEX.pdf)
+
 ## Assignment Specification: Research and Performance Analysis of Decentralized Exchanges on Polkadot and Cosmos
 
 ### Objective
