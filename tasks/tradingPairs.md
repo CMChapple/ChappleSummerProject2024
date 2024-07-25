@@ -1,0 +1,160 @@
+# Top 30 Trading Pairs (If Applicable)
+
+## Equilibrium [[1]]()
+
+No Data Found
+
+## Zenlink [[2]](https://coinmarketcap.com/exchanges/zenlink-astar/)
+
+1. WASTR/USDC
+2. CERES/WASTR
+3. ZLK/WASTR
+4. DOT/WASTR
+5. DEO/WASTR
+
+## StellaSwap [[3]](https://coinmarketcap.com/exchanges/stellaswap-v3/)
+
+1. USDC/WGLMR
+2. xcDOT/WGLMR
+3. xcUSDC/WGLMR
+4. xcUSDT/xcDOT
+5. xcMANTA/WGLMR
+6. USDC/xcUSDC
+7. axlUSDC/xcUSDC
+8. WETH/WGLMR
+9. xcUSDT/xcUSDC
+10. STELLA/WGLMR
+11. stDOT/WGLMR
+12. stDOT/xcDOT
+13. WBTC/WGLMR
+14. xcWIFD/xcDOT
+15. RMRK/WGLMR
+16. xcMANTA/xcUSDT
+17. axlUSDC/WGLMR
+18. mbDXN/STELLA
+19. xcASTR/xcDOT
+20. xcPINK/xcDOT
+21. xcaUSD/WGLMR
+22. xclBTC/WBTC
+23. USDC/axlUSDC
+24. CP/stDOT
+25. xcBNC/scDOT
+26. CP/WGLMR
+27. xcCFG/xcDOT
+28. xcDED/xcDOT
+29. mbDXN/USDC
+30. xcvDOT/xcDOT
+
+## Hydration Omnipool [[4]]()
+
+No Data Found
+
+## Uniswap on Polkadot [[5]]()
+
+No Data Found
+
+## THORchain [[6]](https://coinmarketcap.com/exchanges/thorchain-erc20/?type=spot)
+1. BTC/RUNE
+2. ETH/RUNE
+3. USDT/RUNE
+4. USDC/RUNE
+5. BNB/RUNE
+6. AVAX/RUNE
+7. DOGE/RUNE
+8. LTC/RUNE
+9. BCH/RUNE
+10. WBTC/RUNE
+11. ATOM/RUNE
+12. DAI/RUNE
+13. LUSD/RUNE
+14. GUSD/RUNE
+15. THOR/RUNE
+16. USDP/RUNE
+17. AAVE/RUNE
+18. WSTETH/RUNE
+19. FOX/RUNE
+20. SOL/RUNE
+21. LINK/RUNE
+22. XRUNE/RUNE
+23. TGT/RUNE
+24. SNX/RUNE
+25. DPI/RUNE
+26. FLIP/RUNE
+27. LENDS/RUNE
+28. UOS/RUNE
+29. XDEFI/RUNE
+30. YFI/RUNE
+
+## Osmosis [[7]](https://coinmarketcap.com/exchanges/osmosis/?type=spot)
+
+1. OSMO/USDC
+2. TAI/USDC
+3. ATOM/USDC
+4. ATIM/OSMO
+5. OSMO/USDC
+6. TIA/OSMO
+7. ATOM/OSMO
+8. ETH/USDC
+9. USDC.axl/USDC
+10. OSMO/USDT
+11. ATOM/USDC
+12. WBTC/USDC
+13. USDC.axl/OSMO
+14. DYDX/USDC
+15. SOL/USDC
+16. WBTC/USDC
+17. ATOM/OSMO
+18. USDC.axl/USDC
+19. INJ/USDC
+20. ETH/OSMO
+21. TIA/USDC
+22. SAGA/USDC
+23. AKT/OSMO
+24. WBTC/ETH
+25. MEME/OSMO
+26. USDC/USDT
+27. AKT/USDC
+28. ATOM/OSMO
+29. NTRN/OSMO
+30. AXL/OSMO
+
+## Kujira FIN [[8]](https://coinmarketcap.com/exchanges/kujira-fin/)
+
+1. KUJI/USDC
+2. USDC/USK
+3. KUJI/USK
+4. axlUSDC/USK
+5. KUJI/ATOM
+6. axlUSDC/USDC
+7. ATOM/USK
+8. MNTA/KUJI
+9. MNTA/USK
+10. WBTC/MNTA
+11. OSMO/MNTA
+12. wETH/MNTA
+13. PAXG/USK
+14. ATOM/MNTA
+15. AKT/USDC
+16. RIO/USK
+17. INJ/USDC
+18. SOMM/MNTA
+19. WETH/KUJI
+20. NTRN/USK
+21. FUZN/USK
+22. STARS/MNTA
+23. MNTA/axlUSDC
+24. STARS/USK
+25. WBTC/KUJI
+26. WETH/USDC
+27. ATOM/USDC
+28. stATOM/ATOM
+29. TIA/MNTA
+30. SHD/USK
+
+## Crescent [[9]]()
+
+No Data Found
+
+## Kava Swap [[10]](https://coinmarketcap.com/exchanges/kava-swap/)
+
+Data Unavailable

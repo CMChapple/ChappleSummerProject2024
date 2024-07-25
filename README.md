@@ -6,5 +6,5 @@ Hello, as the name implies this project was written by me, Chris Chapple, during
 
 This project is seperated into two pars. The first being the development of a python program that can automate the adaptor signature encryption method, and testing its capabilities. 
 
-The other part was the research of several preexisting industry solutions to crosschain interoperability
+The other part is the research of several preexisting industry solutions to crosschain interoperability
 

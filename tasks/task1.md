@@ -1,76 +1,56 @@
-# Task 1
+# Polkadot
 
 
-## Polkadot
-
-
-### Equilibrium
+## Equilibrium [[]](https://equilibrium.io/)
 
 
 Equilibrium is a crosschian DEX that exists on the Polkadot chain. Its native token is the EQD, a stable token that is attached to one USD. Equilibrium's main selling points seem to be its efficiency and freedom for end users.
-#### Equilibrium Provides the Following Features
-Feature list found [here](https://equilibrium.io/docs/zh/Equilibrium_WP.pdf)
+
+#### Features [[]](https://equilibrium.io/docs/zh/Equilibrium_WP.pdf)
 
 
-1. Removed mining means that there is little to no flat cost, so smaller transactions can run faster
+1. Crosschain From The Start: Equilibrium is not limited to ERC-20 token pairs, but can include any blockchain connected to the greater Polkadot Network.
+
+2. Competetive Leverage: Equilibrium focuses on creating a competetive money market enviroment allowing for users to obtain much higher leverage rates when compared to traditional platforms. Leverage jumps are protected by using models such as HEM, DEM, and JDCEV
+
+3. On-Chain Orderbook: Equilibirum uses an on-chain orderbook that allows for greater smart contract usage. This makes the orderbook more flexible and allows for developers to reuse smart contracts from other blockchains such as etherium without having to overhaul large amounts of code.
+
+4. Liquidity Pools: Equilibrium offers a liquidity pool that allows users to stake currency which provides them with yield and allows for cheap transactions for other users. This liquidity pool is not clearly distinguishable from others of its kind.
+
+5. API Support: Equilibrium offers an API that allows users to access neccessary information from the blockchain to create smart contracts and automate transactions. Some of the functions includes getting a user ballance, listing orders currently in the order book, placing and cenceling orders, and withdrawling funds from an account.
 
 
-2. Uses Hyper-exponential jump-diffusion model/ Double-exponential jump-diffusion model (HEM/DEM) or jump-to-default extended constant elasticity variance model (JDCEV)
-
-
-3. Smart Contract compatibility via onchain orderbook
-
-
-4. Capable of advanced order types. "Equilibrium DEX will support the following order types: Stop-loss limit, Stop-loss market, Trailing stop, Take profit, and Take Profit limit orders." - I am not exactly sure what all of those mean, but that may be a significant differentiator
-
-
-5. API support that allows the following
-   - List supported trading pairs
-   - List active limit orders on the blockchain's order book
-   - Provide best bid and best offer
-   - Recall past trades on a trading instrument
-   - Get ballance of an account in terms of a specified asset
-   - Withdraw funds from an account
-   - Place a limit order on the order book
-   - Send a market order
-   - Cancel an order and remove it from the order book
-
-
-6. Throughput of 1000 TPS
-
-
-7. Fully on chain
-
-
-8. Fees (0.05% maker: 0.1% taker)
-
-
-9. Equilibrium can trade between any ERC 20 token as well as tokens that exist on the polkadot network.
-
-
-### Zenlink
+## Zenlink [[]](https://zenlink.pro/en/)
 
 
 Zenlink, like equilibrium, is a DEX built around the Polkadot system. Its main selling points seem to revolve around the flexibility of the program, offering upgrade support and sandbox features. This DEX seems to cater more towards developers of parachains
 
+### Selling Points
 
-#### Zenlink Provides the Following Features
+1. One Click Deploy DEX: Parachains can be deployed with one click and to not need to be redeployed once opperational.
+
+2. One Click Connection to Aggregator: dApps on polkadot have easy connection to zenlink and its network throgh the Zenlink DEX Aggregator.
+
+3. Liquidity: Zenlink promises low fees, low slippage, and high speed for investors in their liquidity trading pool
+
+4. Perception-free Cross Chain: Zenlink allows for users to opperate accross multiple blockchains without leaving a fingerprint on each chain, allowing for enhanced privacy accross networks.
+
+5. Rich Composability DEX Experience: Parachains formed on the Zenlink network allow for users to have many options on how they interact with Zenlink as a whole, and gives more freedom of choice for consumers.
+
+### Features [[]](https://zenlink.pro/en/whitePaper/)
 
 
 1. Easy parachain deployment
 2. Simple compatibility with dApps on the Polkadot network
 3. Full liquidity allows for fast trading with low slippage
 
-
-
-
-### StellaSwap
+## StellaSwap
 
 
 StellaSwap is an AMM that is built on Moonbeam to counter the issues with liquidity. It uses several different solutions to solve these issues, instead of relying on one.
 
 
-#### StellaSwap Provides the Following Features
+### StellaSwap Provides the Following Features
 1. Compatibility with ethereum based smart contracts through the Moonbeam Parachain
 
 
@@ -80,5 +60,107 @@ StellaSwap is an AMM that is built on Moonbeam to counter the issues with liquid
 3. Concentrated liquidity allows for low slippage with high yield optimization for users
 
 
-### Hydration (Formerly HydraDX)
+## Hydration Omnipool (Formerly HydraDX)
 
+Hydration seperates itself from other AMM with its liquidity pooling which allows for much faster transactions and less splipage in liquidity.
+
+1. Bug Bounty system promotes pentesting and stress testing allowing for a more stable and secure enviroment for trading
+
+2. Hydration provides single sided LPing in which gives users more choice over their liquidity provisioning
+
+3. Hydration offers both Hydration DCA and Split Trade which are two different methods of trading that have their own benifits
+
+   - Hydration DCA provides users with an extensive UI that allows for more control over transactions, including the frequency of the trades and the amount of blocks used in the transaction. 
+
+   - Split Trade has similar functionality to Hydration DCA, but it automatically estimates how many orders are needed to acieve minimal slipping.
+
+4. Hydration incentivises staking through a rewards system. Staking is benificial for Hydration so creating loyalty and participation incentives is mutually benificial
+
+5. The Omnipool system ties the price of pairs relative to the price of other pairs, decreasing the risk of impairment loss for liquidity providers
+
+# Cosmos
+
+## THORchain
+
+THORchain is an AMM model like some of the other DEXs explained so far. It is a Layer 1 solution built on the Cosmos Layer. 
+
+### THORchain has the following selling points [[]](https://docs.thorchain.org/understanding-thorchain)
+
+1. Cross chain swaps from layer one tokens
+2. No user registration is required to make transaction
+3. Assets are natively secured
+4. Fair pricing without third party invervention
+5. Liquidity pools that boost protocol efficiency
+
+### Other Notable Features
+
+1. Savers: THORchain provides savers
+[[]](https://medium.com/thorchain/thorchain-savers-vaults-fc3f086b4057) 
+which allows for users to earn yield on native assets such as Bitcoin through liquidity pooling, independent of the price of RUNE. 
+
+   Eligable tokens are as follows:
+   
+   - BTC
+   - ETH
+   - BNB
+   - LTC
+   - BCH
+   - DOGE
+   - ATOM
+   - AVAX
+   - Any gas asset used on THORchain supported blockchains
+
+2. Synthetic Assets: THORchain provides synthetic assets that exist as collaterised assets but can switch to being 1:1 pegged when redeemed which differs from other networks, where syntheti assets are either collaterised or pegged but never both.
+
+3. Continuous Liquidity Pool (CPL): THORchain uses a CPL [[]](https://docs.thorchain.org/thorchain-finance/continuous-liquidity-pools) rather than a limit-order books. This system introduces new variables that change how the economy of the liquidty pool opperates. Having a CPL model boosts the competitivity of assets allowing for sellers to maximize their profits and the fees of trading alters to meet demand rather than having a fixed rate for transactions.
+
+4. THORchain allows users to lend (loan) [[]](https://docs.thorchain.org/thorchain-finance/lending) currency. Loans are measured in USD and have 0% intrest rate as well as no expiration. Loans on currencies take currency as collateral to ensure trust in a trustless system. These loans help create circulation and boost the strength of THORchain as a whole.
+
+All assets are paired with RUNE, however as stated in the "savers" section, users do not need to stake RUNE in order to gain yield.
+
+## Osmosis
+
+### Selling Points [[.1]](https://docs.osmosis.zone/overview/educate/osmosis)
+
+1. Customizability of Liquidity Pools: Osmosis allows for greater customizability of liquidity pooling, compared to other systems where there is a singular method that is deemed most efficient. This allows users to create their own methods and experiment with their own efficiencies without having to rely on a generalized solution.
+
+2. AMM as Serviced: Osmosis allows developers greater control over their systems, allowing for a more accessible market. Instead of relying on cookie cutter solutions.
+
+With these selling points, it is clear that Osmosis markets more towards developers and more advanced traders who care about tailoring their own solutions, unlike other solutions that prioritize more in-depth features and usability.
+
+### Features
+
+1. Concentrated Liquidity Pools [[.2]](https://docs.osmosis.zone/overview/features/concentrated-liquidity): 
+
+2. EIP-1559 [[.3]](https://docs.osmosis.zone/overview/features/eip-1559): The EIP-1559 Fee Market is a method used to stabalize the price of transactions, preventing the spike in costs caused by a malicious spam attack. The EIP-1559 uses a formula with a maximum and minimum to bound the price to remain reasonable even in times of high traffic.
+
+3. Fee Abstraction [[.4]](https://docs.osmosis.zone/overview/features/fee-abstraction): Fee abstraction allows users to pay for transactions with IBC tokens rather than being forced to use the blockchain's native token.
+
+4. IBC Hooks [[.5]](https://docs.osmosis.zone/overview/features/ibc-hooks): Osmosis uses software called Wasm Hook which allows interoperability of smart contracts across blockchains. This is one of the main functionalities of Osmosis that allows for blockchain interoperability.
+
+5. IBC Rate Limit [[.6]](https://docs.osmosis.zone/overview/features/ibc-rate-limit): IBC Rate Limit is a safety measure that caps the amount of tokens that can be included in any IBC swap on the Osmosis platform. This is crucial to limit the damages of hacks and bugs which have been proven to be costly to blockchain users in the past.
+
+6. 
+
+## Kujira FIN [[]](https://kujira.network/)
+
+Kujira is a large network of applications based arround usage of the blockchain. Kujira FIN is a Layer 1 DEX program built on cosmos inside of the Kujira network. FIN's main selling points [[]](https://docs.kujira.app/) revolve around its easy use for users with little to no experience and minimized risk with investing, making it optimal for an entry level program.
+
+### Features [[]](https://docs.kujira.app/dapps-and-infrastructure/fin/how-to-use-fin/personal-order-activity)
+
+1. Orderbook Style: Kujira uses an orderbook style approach which is aimed to increase the capital efficiency of the program.
+
+2. BOW: FIN uses its own liquidity pool, BOW, which does not use inflationary reward systems which Kujira claims is effective but unsustainable in the long run. Departing from this method, Kujira aims for long term stability in its opperations
+
+3. Scalability: Kujira is built to withstand high levels of traffic
+
+4. Low fees
+
+5. Future On/Off ramps:
+
+The Fujira documentation was not as in-depth as some of the other applications, most likely since the Kujira network spans much farther than its DEX, FIN. The doc seems more to explain how to use FIN rather than how FIN works behind the scenes. I will need to come back and do more off-doc research on its features.
+
+## Crescent [[]](https://app.crescent.network/orderbook?from=cre&to=bcre)
+
+
+## Sifchain [[]]()
