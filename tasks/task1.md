@@ -1,15 +1,17 @@
 # Polkadot
 
 
-## Equilibrium [[]](https://equilibrium.io/)
+## Equilibrium [[1]](https://equilibrium.io/)
 
 
 Equilibrium is a crosschian DEX that exists on the Polkadot chain. Its native token is the EQD, a stable token that is attached to one USD. Equilibrium's main selling points seem to be its efficiency and freedom for end users.
 
-#### Features [[]](https://equilibrium.io/docs/zh/Equilibrium_WP.pdf)
+#### Features [[2]](https://equilibrium.io/docs/zh/Equilibrium_WP.pdf)
 
 
 1. Crosschain From The Start: Equilibrium is not limited to ERC-20 token pairs, but can include any blockchain connected to the greater Polkadot Network.
+
+2. Highly Efficient: Equilibrium removes the need for miners by utilizing Polkadot's technology, which increases the scalability of the DEX. This allows for cheap and efficient exchanges for smaller orders which would usually be bound by a flat cost. This feature does increase the risk of DoS or DDoS attacks.
 
 2. Competetive Leverage: Equilibrium focuses on creating a competetive money market enviroment allowing for users to obtain much higher leverage rates when compared to traditional platforms. Leverage jumps are protected by using models such as HEM, DEM, and JDCEV
 
@@ -19,10 +21,7 @@ Equilibrium is a crosschian DEX that exists on the Polkadot chain. Its native to
 
 5. API Support: Equilibrium offers an API that allows users to access neccessary information from the blockchain to create smart contracts and automate transactions. Some of the functions includes getting a user ballance, listing orders currently in the order book, placing and cenceling orders, and withdrawling funds from an account.
 
-
-## Zenlink [[]](https://zenlink.pro/en/)
-
-
+## Zenlink [[3]](https://zenlink.pro/en/)
 Zenlink, like equilibrium, is a DEX built around the Polkadot system. Its main selling points seem to revolve around the flexibility of the program, offering upgrade support and sandbox features. This DEX seems to cater more towards developers of parachains
 
 ### Selling Points
@@ -37,32 +36,36 @@ Zenlink, like equilibrium, is a DEX built around the Polkadot system. Its main s
 
 5. Rich Composability DEX Experience: Parachains formed on the Zenlink network allow for users to have many options on how they interact with Zenlink as a whole, and gives more freedom of choice for consumers.
 
-### Features [[]](https://zenlink.pro/en/whitePaper/)
+### Features [[4]](https://zenlink.pro/en/whitePaper/)
 
 
 1. Easy parachain deployment
 2. Simple compatibility with dApps on the Polkadot network
 3. Full liquidity allows for fast trading with low slippage
 
-## StellaSwap
 
+
+## StellaSwap [[5]](https://stellaswap.com/)
 
 StellaSwap is an AMM that is built on Moonbeam to counter the issues with liquidity. It uses several different solutions to solve these issues, instead of relying on one.
 
 
-### StellaSwap Provides the Following Features
-1. Compatibility with ethereum based smart contracts through the Moonbeam Parachain
+### Features [[6]](https://docs.stellaswap.com/)
+
+1. Moonbeam Compatability [[6]](https://docs.stellaswap.com/): Compatibility with ethereum based smart contracts making transitioning to using StellaSwap from solidity easier. Developers do not need to overhaul their code in order to get functionality and instead need to make minor changes.
+
+2. ZAP [[6.1]](https://docs.stellaswap.com/product/decentralized-exchange/zap-1-click-staking): The process of staking tokens is heavily simplified for users, making a low entry level curve. The program will take one type of currency and automatically convert it into an equal amount of the paired token, then stake the pair. StellaSwap provides calculations about the transaction, not normally shown by pools, to give greater transperency to users.
+
+3. Stable Coin Support [[6.2]](https://docs.stellaswap.com/product/yield-farming/mai-stablecoin-minting): Stella is supported by MAI from the Qidao network. It can be minted directly from the StellaSwap interface. MAI can be minted by users on credit. Users can keep their currency but take out MAI tokens and spend their value, staking the original currenct as collateral on the payment
+
+4. Concentrated Liquidity [[6.3]](https://docs.stellaswap.com/product/concentrated-liquidity): Users may concentrate their liquidity in a certain price range in order to increase their yield size by decreasing slipage.
 
 
-2. Simplified yield farming for end users
-
-
-3. Concentrated liquidity allows for low slippage with high yield optimization for users
-
-
-## Hydration Omnipool (Formerly HydraDX)
+## Hydration Omnipool (Formerly HydraDX) [[7]](https://hydration.net/)
 
 Hydration seperates itself from other AMM with its liquidity pooling which allows for much faster transactions and less splipage in liquidity.
+
+### Features [[8]](https://docs.hydration.net/)
 
 1. Bug Bounty system promotes pentesting and stress testing allowing for a more stable and secure enviroment for trading
 
@@ -80,7 +83,7 @@ Hydration seperates itself from other AMM with its liquidity pooling which allow
 
 # Cosmos
 
-## THORchain
+## THORchain [[]]()
 
 THORchain is an AMM model like some of the other DEXs explained so far. It is a Layer 1 solution built on the Cosmos Layer. 
 
@@ -92,7 +95,7 @@ THORchain is an AMM model like some of the other DEXs explained so far. It is a 
 4. Fair pricing without third party invervention
 5. Liquidity pools that boost protocol efficiency
 
-### Other Notable Features
+### Features [[]]()
 
 1. Savers: THORchain provides savers
 [[]](https://medium.com/thorchain/thorchain-savers-vaults-fc3f086b4057) 
@@ -118,7 +121,7 @@ which allows for users to earn yield on native assets such as Bitcoin through li
 
 All assets are paired with RUNE, however as stated in the "savers" section, users do not need to stake RUNE in order to gain yield.
 
-## Osmosis
+## Osmosis [[]]()
 
 ### Selling Points [[.1]](https://docs.osmosis.zone/overview/educate/osmosis)
 
@@ -128,7 +131,7 @@ All assets are paired with RUNE, however as stated in the "savers" section, user
 
 With these selling points, it is clear that Osmosis markets more towards developers and more advanced traders who care about tailoring their own solutions, unlike other solutions that prioritize more in-depth features and usability.
 
-### Features
+### Features [[]]()
 
 1. Concentrated Liquidity Pools [[.2]](https://docs.osmosis.zone/overview/features/concentrated-liquidity): 
 
@@ -146,7 +149,7 @@ With these selling points, it is clear that Osmosis markets more towards develop
 
 Kujira is a large network of applications based arround usage of the blockchain. Kujira FIN is a Layer 1 DEX program built on cosmos inside of the Kujira network. FIN's main selling points [[]](https://docs.kujira.app/) revolve around its easy use for users with little to no experience and minimized risk with investing, making it optimal for an entry level program.
 
-### Features [[]](https://docs.kujira.app/dapps-and-infrastructure/fin/how-to-use-fin/personal-order-activity)
+### Features [[1]](https://docs.kujira.app/dapps-and-infrastructure/fin/how-to-use-fin/personal-order-activity)
 
 1. Orderbook Style: Kujira uses an orderbook style approach which is aimed to increase the capital efficiency of the program.
 
